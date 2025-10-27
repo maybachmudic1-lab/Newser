@@ -224,7 +224,7 @@ export default function Testimonials() {
                 data-testid="button-join-now"
                 asChild
               >
-                <a href="https://t.me/thewealthprince0" target="_blank" rel="noopener noreferrer">
+                <a href="https://t.me/shtrading01" target="_blank" rel="noopener noreferrer">
                   Message a Mentor
                 </a>
               </Button>

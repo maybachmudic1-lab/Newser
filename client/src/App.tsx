@@ -72,7 +72,7 @@ function App() {
                       data-testid="button-message-mentor"
                       asChild
                     >
-                      <a href="https://t.me/thewealthprince0" target="_blank" rel="noopener noreferrer">
+                      <a href="https://t.me/shtrading01" target="_blank" rel="noopener noreferrer">
                         Message a Mentor
                       </a>
                     </Button>
@@ -82,7 +82,7 @@ function App() {
                   <Router />
                 </main>
                 <footer className="py-4 px-6 border-t border-border bg-sidebar text-sidebar-foreground text-center text-sm">
-                  <p>© 2025 Options Trading University. All rights reserved.</p>
+                  <p>© 2025 Elite Options University. All rights reserved.</p>
                 </footer>
               </div>
             </div>

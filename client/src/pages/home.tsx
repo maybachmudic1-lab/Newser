@@ -117,8 +117,8 @@ export default function Home() {
     setShowTelegramModal(true);
   };
 
-  const telegramUsername = "@thewealthprince0";
-  const telegramUrl = "https://t.me/thewealthprince0";
+  const telegramUsername = "@shtrading01";
+  const telegramUrl = "https://t.me/shtrading01";
 
   return (
     <div className="min-h-screen">

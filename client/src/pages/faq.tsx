@@ -163,7 +163,7 @@ export default function FAQ() {
             Frequently Asked Questions
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Everything you need to know about Options Trading University. Can't find what you're looking for? Message us on Telegram.
+            Everything you need to know about Elite Options University. Can't find what you're looking for? Message us on Telegram.
           </p>
         </div>
       </div>
@@ -212,7 +212,7 @@ export default function FAQ() {
               asChild
               data-testid="button-message-mentor"
             >
-              <a href="https://t.me/thewealthprince0" target="_blank" rel="noopener noreferrer">
+              <a href="https://t.me/shtrading01" target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="w-5 h-5 mr-2" />
                 Message a Mentor on Telegram
               </a>
