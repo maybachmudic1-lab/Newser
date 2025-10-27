@@ -57,7 +57,7 @@ export default function Terms() {
               <AccordionContent className="px-6 pb-6">
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   Past performance does not guarantee future results. All content shared through Options 
-                  Trading University (OTU) or its affiliates is strictly for informational and educational 
+                  Trading University (Elite Options) or its affiliates is strictly for informational and educational 
                   purposes only.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
@@ -80,7 +80,7 @@ export default function Terms() {
               <AccordionContent className="px-6 pb-6">
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   The purpose of Elite Options University is to educate and inspire traders through 
-                  training modules, market analysis, and community support. Nothing provided by OTU 
+                  training modules, market analysis, and community support. Nothing provided by Elite Options 
                   constitutes personalized investment advice.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
